@@ -1,8 +1,8 @@
 Welcome to the my GitHub profile. 
 
-At Microsoft from April 2023 to October 2024, as Technical Product Manager under the Learn Product Platform team, developing products with AI features and enhancements, I used GitHub as part of the Learn Platform publishing process which managed over 4 million articles across hundreds of repos.
+At Microsoft from April 2023 to October 2024, as Technical Product Manager under the Learn Product Platform team, I partnered with product and engineering teams to develop products with AI capabilities to enhance the user experience. 
 
-I contributed to several contributor guides maintained in GitHub, specific to one of the product areas I managed: User Feedback to Learn Content. One of the public facing articles is shared below, the other articles were internal.
+The Learn Platform publishing process leverages GitHub to manage over 4 million articles across hundreds of repos. I contributed to several contributor guides maintained in GitHub, specific to the product areas I managed including, User Feedback to Learn Content. One of the public facing articles is shared as follows, the other articles were internal.
 https://learn.microsoft.com/en-us/contribute/content/provide-feedback.
 
 I am passionate about data and data analysis, with over 15 years’ experience in qualitative and quantitative data analysis, analytics and KPI’s. I have define and launched metrics reporting at global companies to provide business and/or operational insights on products, services, financials and infrastructure health.

@@ -1,0 +1,10 @@
+Welcome to the my GitHub profile. 
+
+At Microsoft from April 2023 to October 2024, as Technical Product Manager under the Learn Product Platform team, developing products with AI features and enhancements, I used GitHub as part of the Learn Platform publishing process which managed over 4 million articles across hundreds of repos.
+
+I contributed to several contributor guides maintained in GitHub, specific to one of the product areas I managed: User Feedback to Learn Content. One of the public facing articles is shared below, the other articles were internal.
+https://learn.microsoft.com/en-us/contribute/content/provide-feedback.
+
+I am passionate about data and data analysis, with over 15 years’ experience in qualitative and quantitative data analysis, analytics and KPI’s. I have define and launched metrics reporting at global companies to provide business and/or operational insights on products, services, financials and infrastructure health.
+
+I am currently exploring AI feature development and data with startup, Perception Grid. AI and data are fundamentally intertwined. It takes quality data (qualitative and quantitive) to develop and train AI models. This is an area I am working to learn more about and experiment with.
